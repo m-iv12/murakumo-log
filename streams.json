@@ -16414,5 +16414,19 @@
     "url": "https://www.youtube.com/watch?v=Yw1QSVxaAnc"
    }
   ]
+ },
+ {
+  "id": "fRQyZ6oAbHM",
+  "title": "【Potato Please】じゃがいも向きます【叢雲カゲツ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-04T13:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=fRQyZ6oAbHM",
+  "thumb": "https://i.ytimg.com/vi/fRQyZ6oAbHM/mqdefault.jpg?v=6b12a462",
+  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+  "own": true,
+  "game": "Potato Please",
+  "collabs": []
  }
 ]
