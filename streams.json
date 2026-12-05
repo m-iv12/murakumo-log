@@ -16428,5 +16428,19 @@
   "own": true,
   "game": "Potato Please",
   "collabs": []
+ },
+ {
+  "id": "_LfMGrVPgOg",
+  "title": "【LoL】あの伝説の星導さんとduoランク【叢雲カゲツ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-05T13:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=_LfMGrVPgOg",
+  "thumb": "https://i.ytimg.com/vi/_LfMGrVPgOg/mqdefault.jpg?v=6b140af9",
+  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+  "own": true,
+  "game": "LoL",
+  "collabs": []
  }
 ]
