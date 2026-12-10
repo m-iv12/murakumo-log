@@ -15226,9 +15226,9 @@
   "url": "https://www.youtube.com/watch?v=xdBMfsDiQK4",
   "thumb": "https://i.ytimg.com/vi/xdBMfsDiQK4/mqdefault.jpg",
   "kind": "stream",
-  "status": "upcoming",
-  "start": "2026-12-10T11:00:00Z",
-  "end": null,
+  "status": "done",
+  "start": "2026-12-10T11:00:07Z",
+  "end": "2026-12-10T11:06:06Z",
   "own": true
  }
 }
