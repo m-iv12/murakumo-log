@@ -15224,11 +15224,11 @@
   "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
   "channel_id": "UChdY64fJb14Nfnbs8EGdQig",
   "url": "https://www.youtube.com/watch?v=SR4UxDMIvWQ",
-  "thumb": "https://i.ytimg.com/vi/SR4UxDMIvWQ/mqdefault.jpg?v=6b1a762d",
+  "thumb": "https://i.ytimg.com/vi/SR4UxDMIvWQ/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-10T10:31:49Z",
-  "end": null,
+  "end": "2026-12-10T16:35:49Z",
   "own": true
  }
 }
