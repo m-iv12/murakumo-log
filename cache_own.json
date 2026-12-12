@@ -15240,9 +15240,9 @@
   "url": "https://www.youtube.com/watch?v=GiGIItNu1ic",
   "thumb": "https://i.ytimg.com/vi/GiGIItNu1ic/mqdefault.jpg?v=6b1d2b90",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-12T13:02:26Z",
-  "end": null,
+  "end": "2026-12-12T15:52:53Z",
   "own": true
  }
 }
