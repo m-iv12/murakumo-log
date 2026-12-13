@@ -16526,5 +16526,19 @@
   "own": true,
   "game": "APEX",
   "collabs": []
+ },
+ {
+  "id": "VT9yc9NDH0E",
+  "title": "【 #叢雲カゲツ3Dお披露目 】アトラクトライト【叢雲カゲツ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-13T08:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=VT9yc9NDH0E",
+  "thumb": "https://i.ytimg.com/vi/VT9yc9NDH0E/mqdefault.jpg",
+  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+  "own": true,
+  "game": "叢雲カゲツ3Dお披露目",
+  "collabs": []
  }
 ]
