@@ -16531,14 +16531,28 @@
   "id": "VT9yc9NDH0E",
   "title": "【 #叢雲カゲツ3Dお披露目 】アトラクトライト【叢雲カゲツ/にじさんじ】",
   "kind": "stream",
-  "status": "upcoming",
-  "start": "2026-12-13T08:00:00Z",
-  "end": null,
+  "status": "done",
+  "start": "2026-12-13T08:00:08Z",
+  "end": "2026-12-13T08:05:39Z",
   "url": "https://www.youtube.com/watch?v=VT9yc9NDH0E",
   "thumb": "https://i.ytimg.com/vi/VT9yc9NDH0E/mqdefault.jpg",
   "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
   "own": true,
   "game": "叢雲カゲツ3Dお披露目",
+  "collabs": []
+ },
+ {
+  "id": "VImVQDDZn5s",
+  "title": "【VCR STORY】どんな街なんだ day1【叢雲カゲツ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-13T08:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=VImVQDDZn5s",
+  "thumb": "https://i.ytimg.com/vi/VImVQDDZn5s/mqdefault.jpg?v=6b1e5274",
+  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
   "collabs": []
  }
 ]
