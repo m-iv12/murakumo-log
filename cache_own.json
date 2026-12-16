@@ -15310,9 +15310,9 @@
   "url": "https://www.youtube.com/watch?v=j9EFKMUPhd0",
   "thumb": "https://i.ytimg.com/vi/j9EFKMUPhd0/mqdefault.jpg?v=6b226ec5",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-16T11:20:26Z",
-  "end": null,
+  "end": "2026-12-16T18:02:33Z",
   "own": true
  }
 }
