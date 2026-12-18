@@ -16610,5 +16610,19 @@
   "own": true,
   "game": "VCR STORY",
   "collabs": []
+ },
+ {
+  "id": "kgN01ux-Ez8",
+  "title": "【歌ってみた】命綱/syudou【叢雲カゲツ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-21T10:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=kgN01ux-Ez8",
+  "thumb": "https://i.ytimg.com/vi/kgN01ux-Ez8/mqdefault.jpg",
+  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+  "own": true,
+  "game": "歌ってみた",
+  "collabs": []
  }
 ]
